@@ -1,2 +1,6 @@
-# receita-misto-quente
-Trabalho de HTML semântico
+
+# Receita de Misto Quente
+
+Trabalho de HTML semântico.
+
+🔗 **Link do site:** https://imagensreceitas.netlify.app
